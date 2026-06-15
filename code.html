@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Amul Kool Rose - Indulge in the Fragrance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "tertiary": "#69575e",
+                        "on-secondary-fixed-variant": "#303c9a",
+                        "inverse-on-surface": "#f0f0f2",
+                        "surface": "#f9f9fb",
+                        "tertiary-fixed-dim": "#d7c1c8",
+                        "outline-variant": "#e4bdc2",
+                        "primary-fixed": "#ffd9de",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#ffb2be",
+                        "surface-container": "#edeef0",
+                        "background": "#f9f9fb",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d9dadc",
+                        "surface-variant": "#e2e2e4",
+                        "primary-container": "#e2165f",
+                        "on-primary-container": "#fffbff",
+                        "surface-tint": "#bc004b",
+                        "on-secondary-container": "#202e8c",
+                        "secondary-container": "#8f9cff",
+                        "secondary-fixed": "#dfe0ff",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#400014",
+                        "on-surface-variant": "#5b3f43",
+                        "secondary-fixed-dim": "#bcc2ff",
+                        "surface-container-highest": "#e2e2e4",
+                        "surface-container-high": "#e8e8ea",
+                        "on-secondary-fixed": "#000c62",
+                        "primary": "#b80049",
+                        "surface-container-low": "#f3f3f5",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-tertiary-fixed": "#25181e",
+                        "on-background": "#1a1c1d",
+                        "on-tertiary-fixed-variant": "#524249",
+                        "on-surface": "#1a1c1d",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#8f6f73",
+                        "surface-bright": "#f9f9fb",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#f4dce4",
+                        "tertiary-container": "#827077",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#900038",
+                        "on-tertiary-container": "#fffbff",
+                        "inverse-surface": "#2f3132",
+                        "secondary": "#4955b3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "base": "8px",
+                        "margin-desktop": "120px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "xs": "4px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 40px -10px rgba(184, 0, 73, 0.15);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        /* Nav Links Hover Effect */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: theme('colors.primary');
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Gradient Animation */
+        .hero-gradient {
+            background: linear-gradient(-45deg, theme('colors.primary-fixed'), theme('colors.background'), theme('colors.surface'), #ffe4e8);
+            background-size: 400% 400%;
+            animation: gradient-shift 15s ease infinite;
+        }
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating Animation */
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Shimmer Effect */
+        .shimmer-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(30deg);
+            animation: shimmer 3s infinite linear;
+            pointer-events: none;
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) rotate(30deg); }
+            100% { transform: translateX(100%) rotate(30deg); }
+        }
+
+        /* Scroll Reveal Utility Classes */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Respect prefers-reduced-motion */
+        @media (prefers-reduced-motion: reduce) {
+            .hero-gradient { animation: none; }
+            .animate-float { animation: none; transform: none !important; }
+            .shimmer-btn::after { animation: none; display: none; }
+            .reveal-up { transition: none; opacity: 1; transform: none; }
+            .animate-spin-slow { animation: none; }
+        }
+        
+        .animate-spin-slow {
+            animation: spin 20s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<a class="font-display-lg text-title-md md:text-display-lg font-black text-primary hover:opacity-80 transition-opacity" href="#">
+                Amul Kool Rose
+            </a>
+<div class="hidden md:flex items-center gap-md">
+<a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#our-story">Our Story</a>
+<a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#benefits">Benefits</a>
+<a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#ingredients">Ingredients</a>
+<a class="nav-link font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#where-to-buy">Where to Buy</a>
+</div>
+<div class="flex items-center gap-sm">
+<button aria-label="Shopping Cart" class="hidden md:flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-variant transition-colors hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+<a class="hidden md:inline-flex shimmer-btn bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-full hover:bg-primary/90 hover:-translate-y-0.5 active:scale-95 transition-all shadow-md hover:shadow-lg" href="#shop">
+                    Shop Now
+                </a>
+<!-- Mobile Menu Button -->
+<button aria-label="Menu" class="md:hidden text-on-surface p-2 hover:bg-surface-variant rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="hero-gradient relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden" id="our-story">
+<!-- Decorative background elements -->
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+<div class="absolute top-[-10%] right-[-5%] w-96 h-96 bg-primary-fixed-dim rounded-full mix-blend-multiply filter blur-3xl opacity-70"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-full max-w-lg h-96 bg-secondary-fixed rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop relative z-10 reveal-up">
+<div class="flex flex-col md:flex-row items-center gap-xl">
+<div class="flex-1 text-center md:text-left space-y-md">
+<span class="inline-block px-sm py-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider mb-sm">
+                            New Refreshing Flavor
+                        </span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-sm leading-tight">
+                            Indulge in the <br class="hidden md:block"/> <span class="text-primary">Fragrance of Refreshment</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-lg mx-auto md:mx-0">
+                            The perfect blend of creamy milk and real rose extracts. A nostalgic taste reimagined for the modern palate, served chilled for ultimate satisfaction.
+                        </p>
+<div class="flex flex-col sm:flex-row items-center gap-sm justify-center md:justify-start">
+<a class="w-full sm:w-auto shimmer-btn bg-primary text-on-primary font-label-md text-label-md px-xl py-sm rounded-full hover:bg-primary/90 hover:-translate-y-1 active:scale-95 transition-all shadow-[0_10px_20px_rgba(184,0,73,0.2)] hover:shadow-[0_15px_30px_rgba(184,0,73,0.4)]" href="#shop">
+                                Shop Now
+                            </a>
+<a class="w-full sm:w-auto bg-surface/80 backdrop-blur-sm text-primary font-label-md text-label-md px-xl py-sm rounded-full border border-outline-variant hover:bg-surface hover:-translate-y-1 active:scale-95 transition-all hover:shadow-md" href="#benefits">
+                                Discover More
+                            </a>
+</div>
+</div>
+<div class="flex-1 relative w-full max-w-md mx-auto">
+<!-- Hero Image -->
+<div class="relative z-10 drop-shadow-2xl animate-float">
+<img alt="Amul Kool Rose bottle with splashing pink milk and floating rose petals" class="w-full h-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBZeB5SBaGX_ooncdG2GzaTK-u6foeMq-A8b1ZkJyJylYXvtf_MmFf5j8h108HsJCzug3_bzg8gjdUY_AgLrojfP5laGDtfVLnWb1GAeOBlOko90Cn9_wYOyf0e71VPvn5FPFlFmIlht4b8nYb7nmN8F9chdyRVSO8MjBJz1u2dCa7Z9YVIkIT3Po8wSZyIsBcHaGCyPC8rEcTg3lagMnABmYeJSedbtBxWxiaSfZ8i9KGnSiVHZqLxaHMIlNE9J1QAG9kW69_gxk"/>
+</div>
+<!-- Abstract shapes behind product -->
+<div class="absolute inset-0 z-0 flex items-center justify-center pointer-events-none">
+<div class="w-64 h-64 md:w-80 md:h-80 bg-white rounded-full opacity-50 blur-2xl"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Scroll-Driven 3D Frame Animation Section -->
+<section id="experience-3d" class="relative h-[450vh] bg-[#e597a7]">
+    <!-- Sticky Wrapper -->
+    <div class="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden">
+        <!-- Radial pink background to match image edges -->
+        <div class="absolute inset-0 bg-gradient-to-b from-surface via-[#f3abb8] to-[#e597a7] opacity-60"></div>
+        <div class="absolute inset-0 bg-radial-gradient from-white/10 to-transparent"></div>
+        
+        <!-- HTML5 Canvas for drawing frames -->
+        <canvas id="animation-canvas" class="w-full h-full object-contain pointer-events-none z-10"></canvas>
+        
+        <!-- Story Overlay Container -->
+        <div class="absolute inset-0 z-20 pointer-events-none flex items-center px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full">
+            <!-- Left column for text (on desktop), full width on mobile -->
+            <div class="relative w-full md:w-1/2 h-full flex flex-col justify-center">
+                <!-- Story Card 1 -->
+                <div id="story-card-1" class="absolute inset-x-0 md:inset-x-auto w-full md:max-w-md bg-black/40 backdrop-blur-md p-md rounded-xl border border-white/10 shadow-xl text-white opacity-0 pointer-events-none transition-all duration-300 transform translate-y-10">
+                    <span class="text-primary-fixed font-label-md text-label-md uppercase tracking-wider mb-xs block">Chapter I</span>
+                    <h3 class="font-display-lg text-title-md md:text-headline-lg font-bold text-white mb-sm">Unbottling Refreshment</h3>
+                    <p class="font-body-md text-body-md text-white/90">Feel the instant cooling sensation. An explosion of refreshment that revitalizes your senses on the warmest days.</p>
+                </div>
+                <!-- Story Card 2 -->
+                <div id="story-card-2" class="absolute inset-x-0 md:inset-x-auto w-full md:max-w-md bg-black/40 backdrop-blur-md p-md rounded-xl border border-white/10 shadow-xl text-white opacity-0 pointer-events-none transition-all duration-300 transform translate-y-10">
+                    <span class="text-primary-fixed font-label-md text-label-md uppercase tracking-wider mb-xs block">Chapter II</span>
+                    <h3 class="font-display-lg text-title-md md:text-headline-lg font-bold text-white mb-sm">Real Rose Extracts</h3>
+                    <p class="font-body-md text-body-md text-white/90">Distilled from fresh, handpicked rose petals. A delicate, authentic floral fragrance that makes every gulp special.</p>
+                </div>
+                <!-- Story Card 3 -->
+                <div id="story-card-3" class="absolute inset-x-0 md:inset-x-auto w-full md:max-w-md bg-black/40 backdrop-blur-md p-md rounded-xl border border-white/10 shadow-xl text-white opacity-0 pointer-events-none transition-all duration-300 transform translate-y-10">
+                    <span class="text-primary-fixed font-label-md text-label-md uppercase tracking-wider mb-xs block">Chapter III</span>
+                    <h3 class="font-display-lg text-title-md md:text-headline-lg font-bold text-white mb-sm">Creamy Dairy Goodness</h3>
+                    <p class="font-body-md text-body-md text-white/90">Made with rich, high-quality local farm milk. A velvety smooth texture that feels luxurious on the palate.</p>
+                </div>
+                <!-- Story Card 4 -->
+                <div id="story-card-4" class="absolute inset-x-0 md:inset-x-auto w-full md:max-w-md bg-black/40 backdrop-blur-md p-md rounded-xl border border-white/10 shadow-xl text-white opacity-0 pointer-events-none transition-all duration-300 transform translate-y-10">
+                    <span class="text-primary-fixed font-label-md text-label-md uppercase tracking-wider mb-xs block">Chapter IV</span>
+                    <h3 class="font-display-lg text-title-md md:text-headline-lg font-bold text-white mb-sm">Pure Indulgence</h3>
+                    <p class="font-body-md text-body-md text-white/90">The perfect sweetness to celebrate life's moments. Grab your bottle of Amul Kool Rose and elevate your refreshment.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loader Overlay -->
+        <div id="loader-overlay" class="absolute inset-0 z-30 flex flex-col items-center justify-center bg-[#e597a7] transition-opacity duration-700">
+            <div class="flex flex-col items-center gap-md max-w-xs w-full px-md">
+                <!-- Progress Circle -->
+                <div class="relative w-24 h-24 flex items-center justify-center">
+                    <svg class="w-full h-full transform -rotate-90">
+                        <circle cx="48" cy="48" r="40" stroke="rgba(255,255,255,0.2)" stroke-width="6" fill="transparent"/>
+                        <circle id="loader-progress-circle" cx="48" cy="48" r="40" stroke="white" stroke-width="6" fill="transparent" stroke-dasharray="251.2" stroke-dashoffset="251.2" stroke-linecap="round" class="transition-all duration-150"/>
+                    </svg>
+                    <span id="loader-percentage" class="absolute font-display-lg text-title-md font-bold text-white">0%</span>
+                </div>
+                <div class="text-center">
+                    <h4 class="font-title-md text-title-md font-bold text-white mb-xs">Loading 3D Experience</h4>
+                    <p class="font-body-md text-body-md text-white/80 text-sm">Preparing interactive bottle showcase...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features/Benefits Section (Bento Grid Style) -->
+<section class="py-20 md:py-32 bg-surface-container-lowest" id="benefits">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-xl reveal-up">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-sm">Why You'll Love It</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Experience the unique harmony of taste and texture that makes every sip a moment to cherish.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Feature 1 -->
+<div class="glass-panel p-lg rounded-xl hover:-translate-y-2 transition-all duration-300 soft-shadow hover:shadow-xl group reveal-up" style="transition-delay: 100ms;">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center mb-md group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-sm">Refreshing Taste</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Instantly cools you down on a warm day. The delicate rose notes provide a crisp, clean finish that quenches thirst beautifully.
+                        </p>
+</div>
+<!-- Feature 2 -->
+<div class="glass-panel p-lg rounded-xl hover:-translate-y-2 transition-all duration-300 soft-shadow hover:shadow-xl group reveal-up" style="transition-delay: 200ms;">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center mb-md group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">local_drink</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-sm">Creamy Goodness</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Made with rich, high-quality milk that delivers a velvety smooth texture, offering an indulgent mouthfeel in every gulp.
+                        </p>
+</div>
+<!-- Feature 3 -->
+<div class="glass-panel p-lg rounded-xl hover:-translate-y-2 transition-all duration-300 soft-shadow hover:shadow-xl group reveal-up" style="transition-delay: 300ms;">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-md group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">spa</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-sm">Real Rose Flavor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Infused with genuine rose extracts for an authentic, floral aroma that elevates the drinking experience beyond ordinary flavored milk.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Ingredients Section (Asymmetric Layout) -->
+<section class="py-20 md:py-32 bg-primary-fixed overflow-hidden relative" id="ingredients">
+<!-- Decorative SVG Pattern -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#b80049 1px, transparent 1px); background-size: 32px 32px;"></div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="flex flex-col md:flex-row items-center gap-xl">
+<div class="flex-1 order-2 md:order-1 relative reveal-up">
+<div class="w-full aspect-square rounded-full bg-white/40 backdrop-blur-sm p-4 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-spin-slow"></div>
+<div class="relative z-10 rounded-2xl overflow-hidden soft-shadow bg-white p-lg aspect-[4/3] flex items-center justify-center hover:scale-[1.02] transition-transform duration-500">
+<img alt="Fresh rose petals" class="w-full h-full object-cover rounded-xl" data-alt="A top-down, high-quality macro shot of fresh, dew-covered pink rose petals scattered gracefully across a pristine white marble surface. The lighting is soft and diffused, creating a delicate, romantic, and pure aesthetic. The color palette focuses on soft pinks, pure whites, and subtle grey shadows. The mood is fresh, natural, and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA2bJJ0p4nKKsHsYVSaHJ07AzlB_zGJiNAHZyzUVCHnSJY45yRaGu7xKyXwRX_WS0B-WYi5w1xhsUqMRszDyTJfB7qYYw9UJkvsqoc4cgvvBHJOQC6KS1sKXcPjKYiRvkbx_FFbJUuTH82bEHF7PbOeFmtt81oPiPZuK-05Eete-rwh7spA0Yru3BQL76GsteNsFCJg7g2KmTre2tQJx883JhbYUQaiYAW_6z1cLKYGmRxabkpCPF8scHX3lfV1LhJEsfbDRdy4IU"/>
+</div>
+</div>
+<div class="flex-1 order-1 md:order-2 space-y-lg reveal-up" style="transition-delay: 200ms;">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary-fixed mb-sm">Pure Ingredients, Honest Taste.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We believe that great taste comes from great ingredients. That's why Amul Kool Rose is crafted with care using only the finest components.</p>
+</div>
+<div class="space-y-md">
+<div class="flex items-start gap-sm group">
+<div class="mt-1 w-8 h-8 rounded-full bg-surface flex items-center justify-center shrink-0 group-hover:scale-110 group-hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-sm transition-colors duration-300">check</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-primary-fixed">Fresh Milk</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sourced from local farms to ensure maximum freshness and nutritional value.</p>
+</div>
+</div>
+<div class="flex items-start gap-sm group">
+<div class="mt-1 w-8 h-8 rounded-full bg-surface flex items-center justify-center shrink-0 group-hover:scale-110 group-hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-sm transition-colors duration-300">check</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-primary-fixed">Natural Rose Extracts</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Carefully distilled from real rose petals for an authentic, non-artificial flavor profile.</p>
+</div>
+</div>
+<div class="flex items-start gap-sm group">
+<div class="mt-1 w-8 h-8 rounded-full bg-surface flex items-center justify-center shrink-0 group-hover:scale-110 group-hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-sm transition-colors duration-300">check</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-primary-fixed">Pure Sugar</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Just the right amount of sweetness to balance the floral notes without overpowering.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section (Glassmorphism Banner) -->
+<section class="py-20 md:py-32 bg-surface" id="where-to-buy">
+<div class="max-w-5xl mx-auto px-margin-mobile md:px-margin-desktop reveal-up">
+<div class="relative rounded-2xl overflow-hidden bg-primary-container p-xl text-center soft-shadow hover:shadow-2xl transition-shadow duration-500">
+<!-- Background texture/image for CTA -->
+<div class="absolute inset-0 opacity-20 bg-cover bg-center mix-blend-overlay hover:scale-105 transition-transform duration-1000" data-alt="Abstract soft pink and white liquid swirls resembling milk and strawberry or rose syrup mixing together. The texture is smooth, creamy, and dynamic, with gentle curves and a bright, well-lit studio aesthetic. The mood is appetizing, fluid, and luxurious." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZVNRMoPbTVOV7QF-mMyZGsytbIIGV1wsC2WobTwiL5LRyREOqDQ8ZybKpWO7nbWZTRQWaIyQdWJgWJ2rGucXeq7zVqlZYQ1vr0yLC0GfYq6WKcpTPySAUb_KhVkaeIQynycPlQiDfhE5O9_ujW_RFvwdRXaCdVurWsR-UKssoIXuNLuwqeXlkMhOTXZ9iSvCJ0fQbMASaX4BxU-YZSvt-qsj7QzqHOt_ZRHk3gMiwqG8q0kt01ZpgSzpoyF82I3M7gXH-HCTlqwM')"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-primary-container mb-md">Ready to Cool Down?</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed mb-lg max-w-lg">
+                            Grab a bottle of Amul Kool Rose today and experience the ultimate fragrant refreshment. Available in stores near you or order online.
+                        </p>
+<a class="shimmer-btn bg-surface text-primary font-label-md text-label-md px-xl py-md rounded-full hover:bg-surface-variant hover:-translate-y-1 active:scale-95 transition-all shadow-lg hover:shadow-xl flex items-center gap-xs" href="#shop">
+<span class="material-symbols-outlined group-hover:animate-bounce" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+                            Buy Now
+                        </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface w-full py-xl border-t border-surface-variant">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="font-title-md text-title-md font-bold text-primary text-center md:text-left hover:opacity-80 transition-opacity cursor-pointer">
+                Amul Kool Rose
+                <p class="font-body-md text-body-md text-on-surface-variant mt-xs font-normal text-sm">
+                    © 2024 Amul Kool. Indulge in the Fragrance.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-md md:gap-lg">
+<a class="nav-link font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="nav-link font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="nav-link font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Contact Us</a>
+<a class="nav-link font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Store Locator</a>
+</div>
+</div>
+</footer>
+
+<script>
+        // Simple nav background transition on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-sm');
+                nav.style.backgroundColor = 'rgba(249, 249, 251, 0.95)'; // surface color
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.style.backgroundColor = 'rgba(249, 249, 251, 0.8)';
+            }
+        });
+
+        // Intersection Observer for Scroll Reveals
+        document.addEventListener('DOMContentLoaded', () => {
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            
+            if (!prefersReducedMotion) {
+                const revealElements = document.querySelectorAll('.reveal-up');
+                
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('active');
+                            // Optional: Stop observing once revealed
+                            // observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    root: null,
+                    threshold: 0.1, // Trigger when 10% visible
+                    rootMargin: "0px 0px -50px 0px"
+                });
+
+                revealElements.forEach(el => revealObserver.observe(el));
+            }
+        });
+
+        // 3D Frame Animation logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const canvas = document.getElementById("animation-canvas");
+            if (!canvas) return;
+            const context = canvas.getContext("2d");
+            const section = document.getElementById("experience-3d");
+            
+            const frameCount = 240;
+            const currentFrame = index => `ezgif-40152f2aa384ea99-jpg/ezgif-frame-${index.toString().padStart(3, '0')}.jpg`;
+            const images = Array(frameCount).fill(null);
+            let loadedCount = 0;
+            
+            let targetFrameIndex = 1;
+            let currentFrameIndex = 1;
+            let isRunning = false;
+            
+            // Story cards ranges
+            const cards = [
+                { el: document.getElementById("story-card-1"), start: 0.05, end: 0.25 },
+                { el: document.getElementById("story-card-2"), start: 0.28, end: 0.48 },
+                { el: document.getElementById("story-card-3"), start: 0.51, end: 0.71 },
+                { el: document.getElementById("story-card-4"), start: 0.74, end: 0.94 }
+            ];
+
+            function calculateCardOpacity(progress, start, end) {
+                const fadeRange = 0.06; // fade duration
+                if (progress < start || progress > end) return 0;
+                if (progress >= start && progress < start + fadeRange) {
+                    return (progress - start) / fadeRange;
+                }
+                if (progress <= end && progress > end - fadeRange) {
+                    return (end - progress) / fadeRange;
+                }
+                return 1;
+            }
+
+            function updateCardOpacities(progress) {
+                cards.forEach(card => {
+                    if (!card.el) return;
+                    const opacity = calculateCardOpacity(progress, card.start, card.end);
+                    card.el.style.opacity = opacity;
+                    card.el.style.transform = `translateY(${(1 - opacity) * 20}px)`;
+                    card.el.style.pointerEvents = opacity > 0.5 ? 'auto' : 'none';
+                });
+            }
+
+            function renderFrame(index) {
+                const img = images[index - 1];
+                if (!img || !img.complete) return;
+
+                const imgWidth = img.naturalWidth;
+                const imgHeight = img.naturalHeight;
+                const canvasWidth = canvas.width;
+                const canvasHeight = canvas.height;
+
+                const imgRatio = imgWidth / imgHeight;
+                const canvasRatio = canvasWidth / canvasHeight;
+
+                let renderWidth, renderHeight, x, y;
+
+                if (canvasRatio > imgRatio) {
+                    renderHeight = canvasHeight;
+                    renderWidth = canvasHeight * imgRatio;
+                    y = 0;
+                    x = (canvasWidth - renderWidth) / 2;
+                } else {
+                    renderWidth = canvasWidth;
+                    renderHeight = canvasWidth / imgRatio;
+                    x = 0;
+                    y = (canvasHeight - renderHeight) / 2;
+                }
+
+                context.clearRect(0, 0, canvasWidth, canvasHeight);
+                context.drawImage(img, x, y, renderWidth, renderHeight);
+            }
+
+            function tick() {
+                const diff = targetFrameIndex - currentFrameIndex;
+                if (Math.abs(diff) > 0.05) {
+                    currentFrameIndex += diff * 0.15;
+                    renderFrame(Math.round(currentFrameIndex));
+                    const progress = (currentFrameIndex - 1) / (frameCount - 1);
+                    updateCardOpacities(progress);
+                    requestAnimationFrame(tick);
+                } else {
+                    currentFrameIndex = targetFrameIndex;
+                    renderFrame(Math.round(currentFrameIndex));
+                    const progress = (currentFrameIndex - 1) / (frameCount - 1);
+                    updateCardOpacities(progress);
+                    isRunning = false;
+                }
+            }
+
+            function triggerUpdate() {
+                if (!isRunning) {
+                    isRunning = true;
+                    requestAnimationFrame(tick);
+                }
+            }
+
+            function resizeCanvas() {
+                canvas.width = canvas.parentElement.clientWidth;
+                canvas.height = canvas.parentElement.clientHeight;
+                renderFrame(Math.round(currentFrameIndex));
+            }
+
+            window.addEventListener('resize', resizeCanvas);
+
+            // Calculate initial dimensions
+            canvas.width = canvas.parentElement.clientWidth;
+            canvas.height = canvas.parentElement.clientHeight;
+
+            // Preload images
+            for (let i = 1; i <= frameCount; i++) {
+                const img = new Image();
+                img.src = currentFrame(i);
+                img.onload = () => {
+                    images[i - 1] = img;
+                    loadedCount++;
+                    
+                    // Update loader progress
+                    const circle = document.getElementById("loader-progress-circle");
+                    const percentageText = document.getElementById("loader-percentage");
+                    const progress = loadedCount / frameCount;
+                    
+                    if (circle && percentageText) {
+                        const dashArray = 251.2;
+                        const offset = dashArray - (progress * dashArray);
+                        circle.style.strokeDashoffset = offset;
+                        percentageText.textContent = `${Math.round(progress * 100)}%`;
+                    }
+                    
+                    if (i === 1) {
+                        renderFrame(1);
+                    }
+                    
+                    if (loadedCount === frameCount) {
+                        // Fade out loader
+                        const loader = document.getElementById("loader-overlay");
+                        if (loader) {
+                            loader.style.opacity = "0";
+                            setTimeout(() => {
+                                loader.style.display = "none";
+                            }, 700);
+                        }
+                        renderFrame(1);
+                    }
+                };
+                img.onerror = () => {
+                    loadedCount++;
+                    if (loadedCount === frameCount) {
+                        const loader = document.getElementById("loader-overlay");
+                        if (loader) {
+                            loader.style.opacity = "0";
+                            setTimeout(() => {
+                                loader.style.display = "none";
+                            }, 700);
+                        }
+                        renderFrame(1);
+                    }
+                };
+            }
+
+            // Scroll Handler
+            window.addEventListener("scroll", () => {
+                const rect = section.getBoundingClientRect();
+                const totalScrollableHeight = rect.height - window.innerHeight;
+                if (totalScrollableHeight <= 0) return;
+                
+                const scrolled = -rect.top;
+                let progress = scrolled / totalScrollableHeight;
+                progress = Math.max(0, Math.min(1, progress));
+                
+                targetFrameIndex = 1 + progress * (frameCount - 1);
+                triggerUpdate();
+            });
+        });
+    </script>
+</body></html>
